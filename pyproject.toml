@@ -47,7 +47,7 @@ dependencies = [
     "qtpy>=2.2.0",
     "pygithub",
     "bottleneck",
-    "pyqt6",
+
 ]
 
 [project.optional-dependencies]
